@@ -121,6 +121,19 @@ Um mehr zu rekrutieren muss man normalerweise auf zufällige Ereignisse hoffen o
 		<!-- <pt-BR>Todos os membros da corte podem servir como link(CONCEPT_GENERAL,2), link(CONCEPT_GOVERNOR,2) ou link(CONCEPT_AGENT,2), independentemente de qual seja seu link(CONCEPT_ARCHETYPE). As classificações deles afetam seus recursos globais (na proporção de um terço do líder). Por exemplo, o link(RATING_CHARISMA) deles irá aumentar sua {YIELD_CIVICS}link(YIELD_CIVICS). Além disso, a link(CONCEPT_OPINION_CHARACTER,3) deles sobre você irá aumentar ou diminuir essas taxas de produção de recursos.</pt-BR> -->
 	</Entry>
 	<Entry>
+		<zType>TEXT_HELPTEXT_COGNOMEN_HELP_NAME</zType>
+		<en-US>link(CONCEPT_COGNOMEN): {0_cognomen}</en-US>
+		<es>link(CONCEPT_COGNOMEN): {0}</es>
+		<de>link(CONCEPT_COGNOMEN): {0}</de>
+		<fr>link(CONCEPT_COGNOMEN) : {0}</fr>
+		<ja>link(CONCEPT_COGNOMEN)：{0}</ja>
+		<zh-TW>link(CONCEPT_COGNOMEN)：{0}</zh-TW>
+		<ru>link(CONCEPT_COGNOMEN): {0}</ru>
+		<zh-CN>link(CONCEPT_COGNOMEN)：{0}</zh-CN>
+		<pt-BR>link(CONCEPT_COGNOMEN): {0_cognomen}</pt-BR>
+		<ko>link(CONCEPT_COGNOMEN): {0_cognomen}</ko>
+	</Entry>
+	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_IMPRISON</zType>
 		<en-US>link(MISSION_IMPRISON) Missions let you place a member of your court in jail at the cost of a few link(YIELD_ORDERS,1) and some link(YIELD_TRAINING,1). You must have a link(COUNCIL_CHANCELLOR) to conduct link(MISSION_IMPRISON) Missions. link(MISSION_IMPRISON) Missions may also lead to follow up Events.
 

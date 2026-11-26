@@ -1,4 +1,9 @@
 Version history
+[0.1.9.12] Cognomen progress for current leader is now shown in cognomen tooltip, adjusted AI value for project unlocks,
+           adjusted AI value for future wonders: was multiplied by 1/10 since v1.0.83036, adjusted to either 1/2 value or value minus 2 VP, whichever is higher,
+           added XML-configurable option to disable chop and tile buying for invisible units, bug fix: dead people no longer have  life expectancy,
+           bug fixes stolen from Test branch: techs only get reshuffled when draw pile is empty, AI unit tile danger cache now resets properly,
+           changes to tribal units' fatigue limit are properly applied.
 [0.1.9.11] Fixed a ZoC-cache pollution (for good this time), fixed a possible casting error when trying to load a save from a newer game version, 
            fixed bAIIgnoreApplyValue property of Unit effects which was not getting read at all.
 [0.1.9.10] Update for new game version 1.0.85345: victory checks when Player effects change, stunned and immobile are no longer cooldowns.

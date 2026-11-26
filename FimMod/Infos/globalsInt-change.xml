@@ -215,4 +215,14 @@
 		<!-- % increase for Buy Tile cost if 3 adjacent Tiles belongs to the same Team -->
 		<iValue>-50</iValue>
 	</Entry>
+	<Entry>
+		<zType>BAI_NO_INVISIBLE_CHOP</zType>
+		<!-- Set zo non-zero value to disable chopping for invisible units outside allied borders -->
+		<iValue>1</iValue>
+	</Entry>
+	<Entry>
+		<zType>BAI_NO_INVISIBLE_BUY</zType>
+		<!-- Set zo non-zero value to disable tile buying for invisible units outside allied borders -->
+		<iValue>1</iValue>
+	</Entry>
 </Root>

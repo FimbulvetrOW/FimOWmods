@@ -90,6 +90,7 @@
 - Cathedrals: no more +50% Culture, flat +8 Culture instead
 - Religious Improvements block Improvements from other Religins again
 - Freedom: +2 Growth (instead of +20%)
+- Disabled chopping and Tile buying for invisible units
 
 
 -Siege-related Traits get Bonuses against Forts and Settlements but get reduced Bonus against plain Urban Tiles.
@@ -112,7 +113,7 @@ If you try any other way to contact me, my answer could take months.</descriptio
   <modplatform>Modio</modplatform>
   <modioID>2226901</modioID>
   <modioFileID>0</modioFileID>
-  <modversion>0.8.1.2</modversion>
+  <modversion>0.8.1.3</modversion>
   <modbuild>1.0.85345</modbuild>
   <homepage>https://forums.civfanatics.com/threads/mod-fims-collection-of-small-mods.678240/</homepage>
   <tags>GameInfo,Event,UI</tags>

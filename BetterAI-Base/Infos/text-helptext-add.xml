@@ -629,7 +629,19 @@ The Terrain of the Tile will be converted to Urban when the construction is comp
 		<pt-BR>Só pode ter melhorias link(CONCEPT_URBAN,4).</pt-BR>
 	</Entry>
 	 -->
-	 
+	<Entry>
+		<zType>TEXT_HELPTEXT_COGNOMEN_HELP_PROGRESS_OTHER</zType>
+		<en-US>{0}: {1} ({2}/{3})</en-US>
+		<es>{0}: {1} ({2}/{3})</es>
+		<de>{0}: {1} ({2}/{3})</de>
+		<fr>{0}: {1} ({2}/{3})</fr>
+		<ja>{0}: {1} ({2}/{3})</ja>
+		<zh-TW>{0}: {1} ({2}/{3})</zh-TW>
+		<ru>{0}: {1} ({2}/{3})</ru>
+		<zh-CN>{0}: {1} ({2}/{3})</zh-CN>
+		<pt-BR>{0}: {1} ({2}/{3})</pt-BR>
+		<ko>{0}: {1} ({2}/{3})</ko>
+	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_EFFECT_CITY_HELP_NO_YIELDS_ENABLES_GOVERNOR</zType>
 		<en-US>Enables City {0_governor}</en-US>

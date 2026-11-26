@@ -51,9 +51,10 @@ Features (NOT active by default, but can be used/activated by mods)
 - Triangle offset for Council yields can be set separately from Court yield offsets
 - Agents can be unlocked before Spymaster, assigning them via Leader
 - Overlay types Connected, Roads and Rivers both show River edges highlighted blue, for the Roads and Rivers overlay this replaces the blue highlighting of river adjacent tiles. 
-- Temporary overlay type when hovering over Road contruction in Worker action list can be set to Roads and Rivers instead of the default overlay Connected.
+- Temporary overlay type when hovering over Road contruction in Worker action list can be set to the modded Roads and Rivers overlay instead of the default Connected overlay.
 - Border reveal range can be set separately from border vision (with this, Tactician's extra Vision no longer affects reveal when founding Cities)
-- Counter attacks be be enabled again for flanking situations.
+- Counter attack damage be be enabled again for flanking situations.
+- For invisible Units, chopping and Tile buying can be disabled.
 
 Mods that activate/showcase some of these features are avaiable.
 
@@ -73,6 +74,8 @@ Mods that activate/showcase some of these features are avaiable.
 -- AI knows to also give priority to Culture production of its most cultured Holy City if there are Wonders that can only be built in Holy Cities.
 -- AI will use units with special Tile-buying abilities.
 -- AI will consider Ratings from Traits when upgrading its Characters.
+-- AI will try harder to save for future Wonders.
+-- AI will not longer greatly overvalue Project unlock effects from City Effects.
 
 *Also always active
 - City List Screen: Sort by Culture Level (CTRL + click on Culture) now sorts by Turns left to next Culture level, and only then by progress, 
@@ -84,14 +87,13 @@ Mods that activate/showcase some of these features are avaiable.
 - You can't have more Settlers (built, building and in queue all count) than available free City Sites (reverting change of version 1.0.65497)
    But you can still rush the last ones even with 0 progress (you couldn't before version 1.0.65497)
 - When a City Effect is added to its own aaiEffectCityYieldRate, yield rate calculations are now always accurate
-   AI evaluation can accurately account for the gain or loss of 1x of such an effect. (don't worry if you have no idea what any of this means)
+   AI evaluation can accurately account for the gain or loss of 1x of such an effect.
 - Helptext for Urban contains Urban placement restrictions (base game now has improved upon this but I'm keeping my own version)
 - Helptext for the Ignore ZOC Unit ability will tell you about exceptions
 - no Yield signs will be flipped (Discontent, Maintenance)
-- Character Rating Yield preview for "Leader" position no longer factors in Opinion
+- Character Rating Yield preview for "Leader" position no longer factors in Opinion, because you can't have an opinion of yourself (at least not in the game)
 - modmod XML loading: changes are consistantly applied in mod load order, no matter if they come in the form of -append or -change
 - Helptext for Attributes mentions the non-linear nature of their effects. (Does not mention that this does not apply to unmodded Competitive Mode)
-- Helptext for Range of a Ranged Unit with fixed Range will show a "|" after the Range number, indicting that it is fixed and can't be increased;
 - Dynasty's Prefered Religion will be chosen over alternatives when founding Religion through a bonus (project), it just needs to be valid
    (Christianity needs 2 global Jewish cities, Menachaeism needs 2 global cities with Zoroastrianism and 2 global cities with Christianity)
 - eBonusCities (from improvement) only applies valid bonuses
@@ -100,7 +102,8 @@ Mods that activate/showcase some of these features are avaiable.
 - Improvement bonus Units always spawn at Improvement Tile, or near it
 - Law HelpText displays how many Techs are missing
 - Tribal Camp Unit counter will still go down if you kill a Unit (removed in 1.0.84365) (I guess I should make this optional)
-
+- Life expectancy: Average expected death age is shown for all living Characters, in brackets right next to their current age.
+- Cognomen tooltip now directly shows the progress towards to next 3 to 6 cognomen.
 
 Incompatible with all other exclusive DLL mods - Harmony DLL mods should still work.
 
@@ -116,7 +119,7 @@ If you try any other way to contact me, my answer could take months.</descriptio
   <modplatform>Modio</modplatform>
   <modioID>2302466</modioID>
   <modioFileID>0</modioFileID>
-  <modversion>0.1.9.11</modversion>
+  <modversion>0.1.9.12</modversion>
   <modbuild>1.0.85345</modbuild>
   <homepage>https://forums.civfanatics.com/threads/mod-fims-collection-of-small-mods.678240/</homepage>
   <tags>GameInfo,AI,UI</tags>
