@@ -257,6 +257,8 @@
 		<zType>IMPROVEMENT_TEMPLE_BUDDHISM</zType>
 		<bNoAdjacentReligion>1</bNoAdjacentReligion>
 	</Entry>
+<!-- Culture-% -> static Culture yield. +10% -> +2 Culture  -->
+<!-- Cathedral: +40% -> +8  -->
 	<Entry>
 		<zType>IMPROVEMENT_CATHEDRAL_ZOROASTRIANISM</zType>
 		<bNoAdjacentReligion>1</bNoAdjacentReligion>
@@ -317,6 +319,69 @@
 			</Pair>
 		</aiYieldOutput>
 	</Entry>
+<!-- Mausoleum: +50% -> +10  -->
+	<Entry>
+		<zType>IMPROVEMENT_MAUSOLEUM</zType>
+		<aiYieldOutput>
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>180</iValue>
+			</Pair>
+		</aiYieldOutput>
+	</Entry>
+<!-- Holy Site: +20% -> +4  -->
+	<Entry>
+		<zType>IMPROVEMENT_HOLY_SITE_ZOROASTRIANISM</zType>
+		<bNoAdjacentReligion>1</bNoAdjacentReligion>
+		<aiYieldOutput>
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>40</iValue>
+			</Pair>
+		</aiYieldOutput>
+	</Entry>
+	<Entry>
+		<zType>IMPROVEMENT_HOLY_SITE_JUDAISM</zType>
+		<bNoAdjacentReligion>1</bNoAdjacentReligion>
+		<aiYieldOutput>
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>40</iValue>
+			</Pair>
+		</aiYieldOutput>
+	</Entry>
+	<Entry>
+		<zType>IMPROVEMENT_HOLY_SITE_CHRISTIANITY</zType>
+		<bNoAdjacentReligion>1</bNoAdjacentReligion>
+		<aiYieldOutput>
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>40</iValue>
+			</Pair>
+		</aiYieldOutput>
+	</Entry>
+	<Entry>
+		<zType>IMPROVEMENT_HOLY_SITE_MANICHAEISM</zType>
+		<bNoAdjacentReligion>1</bNoAdjacentReligion>
+		<aiYieldOutput>
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>40</iValue>
+			</Pair>
+		</aiYieldOutput>
+	</Entry>
+	<Entry>
+		<zType>IMPROVEMENT_HOLY_SITE_BUDDHISM</zType>
+		<bNoAdjacentReligion>1</bNoAdjacentReligion>
+		<aiYieldOutput>
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>40</iValue>
+			</Pair>
+		</aiYieldOutput>
+	</Entry>
+	
+	
 	<Entry>
 		<zType>IMPROVEMENT_BATHS_1</zType>
 <!-- 

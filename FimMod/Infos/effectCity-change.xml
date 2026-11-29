@@ -308,7 +308,7 @@
 			</Pair>
 		</aiYieldModifier>
 		<aeLuxuryResources>
-<!-- 
+<!--
 			<zValue>RESOURCE_SILK</zValue>
 			<zValue>RESOURCE_PORCELAIN</zValue>
 			<zValue>RESOURCE_EXOTIC_FUR</zValue>
@@ -317,6 +317,7 @@
 -->
 		</aeLuxuryResources>
 	</Entry>
+<!--Culture-% -> static Culture yield. +10% -> +2 Culture  -->
 	<Entry>
 		<zType>EFFECTCITY_IMPROVEMENTCLASS_CATHEDRAL</zType>
 		<aiYieldModifier>
@@ -328,6 +329,839 @@
 -->
 		</aiYieldModifier>
 	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_IMPROVEMENT_MAUSOLEUM_ALL</zType>
+		<aiYieldModifier>
+<!--
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>50</iValue>
+			</Pair>
+-->
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_IMPROVEMENTCLASS_HOLY_SITE</zType>
+		<aiYieldModifier>
+<!--
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>20</iValue>
+			</Pair>
+-->
+		</aiYieldModifier>
+	</Entry>
+<!--Culture-% -> static Culture yield. +5% -> +1 Culture  -->
+	<Entry>
+		<zType>EFFECTCITY_TRAIT_PIOUS</zType>
+		<Name>TEXT_EFFECTCITY_TRAIT_PIOUS</Name>
+		<aiYieldRate>
+			<Pair>
+				<zIndex>YIELD_HAPPINESS</zIndex>
+				<iValue>20</iValue>
+			</Pair>
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+		</aiYieldRate>
+		<aiYieldModifier>
+<!--
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>5</iValue>
+			</Pair>
+-->
+		</aiYieldModifier>
+	</Entry>
+
+<!--Growth-%-All -> static Growth yield. +20% -> +2 Growth all cities, extra + 2 growth in city  -->
+	<Entry>
+		<zType>EFFECTCITY_IMPROVEMENT_HANGING_GARDENS_ALL</zType>
+		<aiYieldRate>
+			<Pair>
+				<zIndex>YIELD_GROWTH</zIndex>
+				<iValue>20</iValue>
+			</Pair>
+		</aiYieldRate>
+		<aiYieldModifier>
+<!--
+			<Pair>
+				<zIndex>YIELD_GROWTH</zIndex>
+				<iValue>20</iValue>
+			</Pair>
+-->
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_NATION_BABYLONIA</zType>
+		<aiYieldRate>
+			<Pair>
+				<zIndex>YIELD_SCIENCE</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+			<Pair>
+				<zIndex>YIELD_GROWTH</zIndex>
+				<iValue>20</iValue>
+			</Pair>
+		</aiYieldRate>
+		<aiYieldModifier>
+<!--
+			<Pair>
+				<zIndex>YIELD_GROWTH</zIndex>
+				<iValue>20</iValue>
+			</Pair>
+-->
+		</aiYieldModifier>
+	</Entry>
+
+	<Entry>
+		<zType>EFFECTCITY_PROJECT_PROPAGANDA</zType>
+		<aiYieldRate>
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>40</iValue>
+			</Pair>
+		</aiYieldRate>
+		<aiYieldModifier>
+<!--
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>20</iValue>
+			</Pair>
+-->
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_PROJECT_ROYAL_INSCRIPTIONS</zType>
+		<aiYieldRate>
+			<Pair>
+				<zIndex>YIELD_GROWTH</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+			<Pair>
+				<zIndex>YIELD_HAPPINESS</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+		</aiYieldRate>
+		<aiYieldModifier>
+<!--
+			<Pair>
+				<zIndex>YIELD_GROWTH</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+-->
+			<Pair>
+				<zIndex>YIELD_CIVICS</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+<!--
+			<Pair>
+				<zIndex>YIELD_HAPPINESS</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+-->
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_PROJECT_LUXURIOUS_DELIGHTS</zType>
+		<aiYieldRate>
+			<Pair>
+				<zIndex>YIELD_HAPPINESS</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>40</iValue>
+			</Pair>
+		</aiYieldRate>
+		<aiYieldModifier>
+<!--
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>20</iValue>
+			</Pair>
+-->
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_PROJECT_MISTHOPHORIA</zType>
+		<aiYieldRate>
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>40</iValue>
+			</Pair>
+		</aiYieldRate>
+		<aiYieldModifier>
+<!--
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>20</iValue>
+			</Pair>
+-->
+			<Pair>
+				<zIndex>YIELD_CIVICS</zIndex>
+				<iValue>20</iValue>
+			</Pair>
+			<Pair>
+				<zIndex>YIELD_MAINTENANCE</zIndex>
+				<iValue>20</iValue>
+			</Pair>
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_PROJECT_SEWER_SYSTEM</zType>
+		<aiYieldRate>
+			<Pair>
+				<zIndex>YIELD_HAPPINESS</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+			<Pair>
+				<zIndex>YIELD_GROWTH</zIndex>
+				<iValue>20</iValue>
+			</Pair>
+		</aiYieldRate>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_MAINTENANCE</zIndex>
+				<iValue>20</iValue>
+			</Pair>
+<!--
+			<Pair>
+				<zIndex>YIELD_GROWTH</zIndex>
+				<iValue>20</iValue>
+			</Pair>
+-->
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_PROJECT_TURPAN_WELLS</zType>
+		<aiYieldRate>
+			<Pair>
+				<zIndex>YIELD_MONEY</zIndex>
+				<iValue>40</iValue>
+			</Pair>
+			<Pair>
+				<zIndex>YIELD_GROWTH</zIndex>
+				<iValue>20</iValue>
+			</Pair>
+		</aiYieldRate>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_SCIENCE</zIndex>
+				<iValue>-10</iValue>
+			</Pair>
+<!--
+			<Pair>
+				<zIndex>YIELD_GROWTH</zIndex>
+				<iValue>20</iValue>
+			</Pair>
+-->
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_PROJECT_HORREUM</zType>
+		<aiYieldRate>
+			<Pair>
+				<zIndex>YIELD_MONEY</zIndex>
+				<iValue>-50</iValue>
+			</Pair>
+			<Pair>
+				<zIndex>YIELD_CIVICS</zIndex>
+				<iValue>-20</iValue>
+			</Pair>
+			<Pair>
+				<zIndex>YIELD_GROWTH</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>40</iValue>
+			</Pair>
+		</aiYieldRate>
+		<aiYieldModifier>
+<!--
+			<Pair>
+				<zIndex>YIELD_GROWTH</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>20</iValue>
+			</Pair>
+-->
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_PROJECT_TERRACE_LOVE_SHRINE</zType>
+		<aiYieldRate>
+			<Pair>
+				<zIndex>YIELD_HAPPINESS</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+			<Pair>
+				<zIndex>YIELD_GROWTH</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+		</aiYieldRate>
+		<aiYieldModifier>
+<!--
+			<Pair>
+				<zIndex>YIELD_GROWTH</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+-->
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_PROJECT_TERRACE_WISDOM_SHRINE</zType>
+		<aiYieldRate>
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>20</iValue>
+			</Pair>
+		</aiYieldRate>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_SCIENCE</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+<!--
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+-->
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_PROJECT_CONFUCIANISM</zType>
+		<aiYieldRate>
+			<Pair>
+				<zIndex>YIELD_TRAINING</zIndex>
+				<iValue>-20</iValue>
+			</Pair>
+			<Pair>
+				<zIndex>YIELD_HAPPINESS</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>40</iValue>
+			</Pair>
+		</aiYieldRate>
+		<aiYieldModifier>
+<!--
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>20</iValue>
+			</Pair>
+-->
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_PROJECT_SALT_PRODUCTION</zType>
+		<aiYieldRate>
+			<Pair>
+				<zIndex>YIELD_GROWTH</zIndex>
+				<iValue>20</iValue>
+			</Pair>
+		</aiYieldRate>
+		<aiYieldModifier>
+<!--
+			<Pair>
+				<zIndex>YIELD_GROWTH</zIndex>
+				<iValue>20</iValue>
+			</Pair>
+-->
+			<Pair>
+				<zIndex>YIELD_MAINTENANCE</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_PROJECT_MANUAL_OF_RHETORIC</zType>
+		<aiYieldRate>
+			<Pair>
+				<zIndex>YIELD_HAPPINESS</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>40</iValue>
+			</Pair>
+		</aiYieldRate>
+		<aiYieldModifier>
+<!--
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>20</iValue>
+			</Pair>
+-->
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_PROJECT_LEVIATHAN</zType>
+		<aiYieldRate>
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>40</iValue>
+			</Pair>
+		</aiYieldRate>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_TRAINING</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+<!--
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>20</iValue>
+			</Pair>
+-->
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_PROJECT_WORK_OF_ART</zType>
+		<aiYieldRate>
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>40</iValue>
+			</Pair>
+		</aiYieldRate>
+		<aiYieldModifier>
+<!--
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>20</iValue>
+			</Pair>
+-->
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_PROJECT_PAGAN_CULT_HEALING</zType>
+		<aiYieldRate>
+			<Pair>
+				<zIndex>YIELD_GROWTH</zIndex>
+				<iValue>20</iValue>
+			</Pair>
+		</aiYieldRate>
+		<aiYieldModifier>
+<!--
+			<Pair>
+				<zIndex>YIELD_GROWTH</zIndex>
+				<iValue>20</iValue>
+			</Pair>
+-->
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_PROJECT_WARRIOR_TRADITION</zType>
+		<aiYieldRate>
+			<Pair>
+				<zIndex>YIELD_HAPPINESS</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+		</aiYieldRate>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_CIVICS</zIndex>
+				<iValue>-5</iValue>
+			</Pair>
+<!--
+			<Pair>
+				<zIndex>YIELD_HAPPINESS</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+-->
+			<Pair>
+				<zIndex>YIELD_TRAINING</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_PROJECT_MONUMENT_OF_HOPE</zType>
+		<aiYieldRate>
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>50</iValue>
+			</Pair>
+			<Pair>
+				<zIndex>YIELD_HAPPINESS</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+		</aiYieldRate>
+		<aiYieldModifier>
+<!--
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>25</iValue>
+			</Pair>
+			<Pair>
+				<zIndex>YIELD_HAPPINESS</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+-->
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_PROJECT_ZOOLOGICAL_SOCIETY_PROJECT_ZOO</zType>
+		<aiYieldRate>
+			<Pair>
+				<zIndex>YIELD_HAPPINESS</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>40</iValue>
+			</Pair>
+		</aiYieldRate>
+		<aiYieldModifier>
+<!--
+			<Pair>
+				<zIndex>YIELD_HAPPINESS</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>20</iValue>
+			</Pair>
+-->
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_PROJECT_THE_SAND_PITS</zType>
+		<aiYieldRate>
+			<Pair>
+				<zIndex>YIELD_HAPPINESS</zIndex>
+				<iValue>20</iValue>
+			</Pair>
+		</aiYieldRate>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_TRAINING</zIndex>
+				<iValue>20</iValue>
+			</Pair>
+<!--
+			<Pair>
+				<zIndex>YIELD_HAPPINESS</zIndex>
+				<iValue>20</iValue>
+			</Pair>
+-->
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_GOLDEN_TREE</zType>
+		<aiYieldRate>
+			<Pair>
+				<zIndex>YIELD_GROWTH</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+		</aiYieldRate>
+		<aiYieldModifier>
+<!--
+			<Pair>
+				<zIndex>YIELD_GROWTH</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+-->
+		</aiYieldModifier>
+	</Entry>
+	
+	<!-- Steele -->
+<!--
+	<Entry>
+		<zType>EFFECTCITY_STELE_1_CHAMPIONS</zType>
+		<Name>TEXT_EFFECTCITY_STELE_1_CHAMPIONS</Name>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_TRAINING</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_STELE_2_CHAMPIONS</zType>
+		<Name>TEXT_EFFECTCITY_STELE_2_CHAMPIONS</Name>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_TRAINING</zIndex>
+				<iValue>25</iValue>
+			</Pair>
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_STELE_3_CHAMPIONS</zType>
+		<Name>TEXT_EFFECTCITY_STELE_3_CHAMPIONS</Name>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_TRAINING</zIndex>
+				<iValue>50</iValue>
+			</Pair>
+		</aiYieldModifier>
+	</Entry>
+-->
+	<Entry>
+		<zType>EFFECTCITY_STELE_1_RIDERS</zType>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_TRAINING</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_STELE_2_RIDERS</zType>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_TRAINING</zIndex>
+				<iValue>25</iValue>
+			</Pair>
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_STELE_3_RIDERS</zType>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_TRAINING</zIndex>
+				<iValue>50</iValue>
+			</Pair>
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_STELE_1_HUNTERS</zType>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_TRAINING</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_STELE_2_HUNTERS</zType>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_TRAINING</zIndex>
+				<iValue>25</iValue>
+			</Pair>
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_STELE_3_HUNTERS</zType>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_TRAINING</zIndex>
+				<iValue>50</iValue>
+			</Pair>
+		</aiYieldModifier>
+	</Entry>
+<!--
+	<Entry>
+		<zType>EFFECTCITY_STELE_1_PATRONS</zType>
+		<Name>TEXT_EFFECTCITY_STELE_1_PATRONS</Name>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_CIVICS</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_STELE_2_PATRONS</zType>
+		<Name>TEXT_EFFECTCITY_STELE_2_PATRONS</Name>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_CIVICS</zIndex>
+				<iValue>25</iValue>
+			</Pair>
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_STELE_3_PATRONS</zType>
+		<Name>TEXT_EFFECTCITY_STELE_3_PATRONS</Name>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_CIVICS</zIndex>
+				<iValue>50</iValue>
+			</Pair>
+		</aiYieldModifier>
+	</Entry>
+-->
+	<Entry>
+		<zType>EFFECTCITY_STELE_1_STATESMEN</zType>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_CIVICS</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_STELE_2_STATESMEN</zType>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_CIVICS</zIndex>
+				<iValue>25</iValue>
+			</Pair>
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_STELE_3_STATESMEN</zType>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_CIVICS</zIndex>
+				<iValue>50</iValue>
+			</Pair>
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_STELE_1_ARTISANS</zType>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_CIVICS</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_STELE_2_ARTISANS</zType>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_CIVICS</zIndex>
+				<iValue>25</iValue>
+			</Pair>
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_STELE_3_ARTISANS</zType>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_CIVICS</zIndex>
+				<iValue>50</iValue>
+			</Pair>
+		</aiYieldModifier>
+	</Entry>
+<!--
+	<Entry>
+		<zType>EFFECTCITY_STELE_1_CLERICS</zType>
+		<Name>TEXT_EFFECTCITY_STELE_1_CLERICS</Name>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_SCIENCE</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_STELE_2_CLERICS</zType>
+		<Name>TEXT_EFFECTCITY_STELE_2_CLERICS</Name>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_SCIENCE</zIndex>
+				<iValue>25</iValue>
+			</Pair>
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_STELE_3_CLERICS</zType>
+		<Name>TEXT_EFFECTCITY_STELE_3_CLERICS</Name>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_SCIENCE</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+		</aiYieldModifier>
+	</Entry>
+-->
+	<Entry>
+		<zType>EFFECTCITY_STELE_1_SAGES</zType>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_STELE_2_SAGES</zType>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_SCIENCE</zIndex>
+				<iValue>25</iValue>
+			</Pair>
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_STELE_3_SAGES</zType>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_SCIENCE</zIndex>
+				<iValue>50</iValue>
+			</Pair>
+		</aiYieldModifier>
+	</Entry>
+<!--
+	<Entry>
+		<zType>EFFECTCITY_STELE_1_TRADERS</zType>
+		<Name>TEXT_EFFECTCITY_STELE_1_TRADERS</Name>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_MONEY</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_STELE_2_TRADERS</zType>
+		<Name>TEXT_EFFECTCITY_STELE_2_TRADERS</Name>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_MONEY</zIndex>
+				<iValue>25</iValue>
+			</Pair>
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_STELE_3_TRADERS</zType>
+		<Name>TEXT_EFFECTCITY_STELE_3_TRADERS</Name>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_MONEY</zIndex>
+				<iValue>50</iValue>
+			</Pair>
+		</aiYieldModifier>
+	</Entry>
+-->
+	<Entry>
+		<zType>EFFECTCITY_STELE_1_LANDOWNERS</zType>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_MONEY</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_STELE_2_LANDOWNERS</zType>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_MONEY</zIndex>
+				<iValue>25</iValue>
+			</Pair>
+		</aiYieldModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_STELE_3_LANDOWNERS</zType>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_MONEY</zIndex>
+				<iValue>50</iValue>
+			</Pair>
+		</aiYieldModifier>
+	</Entry>
+
 	<!-- keeping pre-74111 versions. Tyranny, Pilgrimage change can stay -->
 	<Entry>
 		<zType>EFFECTCITY_LAW_SLAVERY</zType>
@@ -386,7 +1220,7 @@
 	</Entry>
 	
 	<!-- what to do with those -->
-<!-- 
+<!--
 	<Entry>
 		<zType>EFFECTCITY_IMPROVEMENT_NECROPOLIS_ALL</zType>
 
@@ -397,7 +1231,7 @@
 			</Pair>
 		</aiYieldRatePaganReligion>
 -->
-<!-- 
+<!--
 		<aaiImprovementClassYield>
 			<Pair>
 				<zIndex>IMPROVEMENTCLASS_TEMPLE</zIndex>
@@ -410,7 +1244,7 @@
 
 	</Entry>
 -->
-<!-- 
+<!--
 	<Entry>
 		<zType>EFFECTCITY_IMPROVEMENT_ISHTAR_GATE</zType>
 		<aiYieldRateCulture>
@@ -423,17 +1257,6 @@
 -->
 <!--
 	<Entry>
-		<zType>EFFECTCITY_IMPROVEMENT_MAUSOLEUM_ALL</zType>
-		<aiYieldModifier>
-			<Pair>
-				<zIndex>YIELD_CULTURE</zIndex>
-				<iValue>50</iValue>
-			</Pair>
-		</aiYieldModifier>
-	</Entry>
--->
-<!-- 
-	<Entry>
 		<zType>EFFECTCITY_IMPROVEMENT_HAGIA_SOPHIA</zType>
 
 		<aiYieldRateCulture>
@@ -445,7 +1268,7 @@
 
 	</Entry>
 -->
-<!-- old
+<!--old
 	<Entry>
 		<zType>EFFECTCITY_IMPROVEMENT_VIA_RECTA_SOUK_ALL</zType>
 		<aaiEffectCityYieldRate>
@@ -458,9 +1281,9 @@
 			</Pair>
 		</aaiEffectCityYieldRate>
 	</Entry>
- -->
-<!-- new -->
-<!-- 
+-->
+<!--new -->
+<!--
 	<Entry>
 		<zType>EFFECTCITY_IMPROVEMENT_VIA_RECTA_SOUK</zType>
 		<aeLuxuryResources>
@@ -477,8 +1300,8 @@
 			<zValue>RESOURCE_PEARL</zValue>
 
 		</aeLuxuryResources>
- -->
-<!-- 
+-->
+<!--
 		<aiYieldRateCulture>
 			<Pair>
 				<zIndex>YIELD_GROWTH</zIndex>

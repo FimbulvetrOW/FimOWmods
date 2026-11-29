@@ -1,4 +1,5 @@
 Version history
+[0.1.9.13] fixed Trait description in Character Helptext, reverted most changes to the potential bonuses part of Improvement Helptext (resources still listed first).
 [0.1.9.12] Cognomen progress for current leader is now shown in cognomen tooltip, adjusted AI value for project unlocks,
            adjusted AI value for future wonders: was multiplied by 1/10 since v1.0.83036, adjusted to either 1/2 value or value minus 2 VP, whichever is higher,
            added XML-configurable option to disable chop and tile buying for invisible units, bug fix: dead people no longer have  life expectancy,

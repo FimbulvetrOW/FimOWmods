@@ -474,6 +474,65 @@
 		</aiYieldOutput>
 	</Entry>
 	<Entry>
+		<zType>IMPROVEMENT_MAUSOLEUM</zType>
+		<aiYieldOutput>
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>180</iValue>
+			</Pair>
+		</aiYieldOutput>
+	</Entry>
+	<Entry>
+		<zType>IMPROVEMENT_HOLY_SITE_ZOROASTRIANISM</zType>
+		<bNoAdjacentReligion>1</bNoAdjacentReligion>
+		<aiYieldOutput>
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>40</iValue>
+			</Pair>
+		</aiYieldOutput>
+	</Entry>
+	<Entry>
+		<zType>IMPROVEMENT_HOLY_SITE_JUDAISM</zType>
+		<bNoAdjacentReligion>1</bNoAdjacentReligion>
+		<aiYieldOutput>
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>40</iValue>
+			</Pair>
+		</aiYieldOutput>
+	</Entry>
+	<Entry>
+		<zType>IMPROVEMENT_HOLY_SITE_CHRISTIANITY</zType>
+		<bNoAdjacentReligion>1</bNoAdjacentReligion>
+		<aiYieldOutput>
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>40</iValue>
+			</Pair>
+		</aiYieldOutput>
+	</Entry>
+	<Entry>
+		<zType>IMPROVEMENT_HOLY_SITE_MANICHAEISM</zType>
+		<bNoAdjacentReligion>1</bNoAdjacentReligion>
+		<aiYieldOutput>
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>40</iValue>
+			</Pair>
+		</aiYieldOutput>
+	</Entry>
+	<Entry>
+		<zType>IMPROVEMENT_HOLY_SITE_BUDDHISM</zType>
+		<bNoAdjacentReligion>1</bNoAdjacentReligion>
+		<aiYieldOutput>
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>40</iValue>
+			</Pair>
+		</aiYieldOutput>
+	</Entry>
+	<Entry>
 		<zType>IMPROVEMENT_PAGAN_STATUE_TEMPLE</zType>
 		<aiYieldOutput>
 			<Pair>

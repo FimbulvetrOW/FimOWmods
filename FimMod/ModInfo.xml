@@ -18,12 +18,13 @@
   Pyramids -25% adopt Law Cost (from -50%),
   Apadanda -50% maint. reduction only to city (instead of all cities),
   Ishtar Gate only +50 culture (from +100)
-  Cothon no longer produces Triremes, instead gives a -25% Train time reducting,
-  Colosseum doesn't produce Swordsmen and doesn't give +1 Training in City,
+  Cothon no longer produces Triremes, instead gives a -25% Train time reduction,
+  Colosseum doesn't produce Swordsmen and doesn't give +1 Training/Pop in City,
     instead all new Infantry Units in the City start with Tough, and all Cities get flat +1 Training;
   Heliopolis gives only +0.5 Order per Acolyte, instead of +1 per Shrine;
   Al Khazneh now gives +20% Money and upgrades all Treasury I to Treasury II where possible and adds Treasury I 
    to Cities that don't have it, no longer gives Luxuries;.
+  Hanging Gardens now give +2 flat Growth to City, in addition to +2 flat Growth to all Cities, instead of +20% to all Cities.
 - (Base DLL feature) some lvl 1 and a few lvl 2 improvements can now be unlocked earlier, in addition to their normal unlock Tech + Culture.
    (Example: A City with Strong Culture can build a Courthouse at Tech Phalanx already, one Tech earlier.)
    Ministry no longer needs to be right next to the Courthouse.
@@ -87,10 +88,13 @@
 - Cities are immune to Critial Hits again (changed in 74622 update)
 - Missions that were changed (in 74622 update) cost Civics again (Slander, Trade, High Synod)
 - Markets unlock at Developing/Strong/Legendary again
-- Cathedrals: no more +50% Culture, flat +8 Culture instead
-- Religious Improvements block Improvements from other Religins again
+- Cathedrals: no more +50% Culture, flat +8 Culture instead. 
+-- All other effects that give +X% Culture now give flat +X/5 Culture instead. (negative % effects still remain)
 - Freedom: +2 Growth (instead of +20%)
+-- Growth and Happiness: All other effects that give +X% Growth/Happiness now give flat +X/10 Growth/Happiness instead. (negative % effects still remain)
+- Religious Improvements block Improvements from other Religins again
 - Disabled chopping and Tile buying for invisible units
+
 
 
 -Siege-related Traits get Bonuses against Forts and Settlements but get reduced Bonus against plain Urban Tiles.
@@ -113,7 +117,7 @@ If you try any other way to contact me, my answer could take months.</descriptio
   <modplatform>Modio</modplatform>
   <modioID>2226901</modioID>
   <modioFileID>0</modioFileID>
-  <modversion>0.8.1.3</modversion>
+  <modversion>0.8.1.4</modversion>
   <modbuild>1.0.85345</modbuild>
   <homepage>https://forums.civfanatics.com/threads/mod-fims-collection-of-small-mods.678240/</homepage>
   <tags>GameInfo,Event,UI</tags>
