@@ -869,6 +869,31 @@
 -->
 		</aiYieldModifier>
 	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_PROJECT_AUSTERITY</zType>
+		<aiYieldRate>
+			<Pair>
+				<zIndex>YIELD_DISCONTENT</zIndex>
+				<iValue>30</iValue>
+			</Pair>
+		</aiYieldRate>
+		<aiYieldModifier>
+			<Pair>
+				<zIndex>YIELD_MAINTENANCE</zIndex>
+				<iValue>-50</iValue>
+			</Pair>
+<!-- 
+			<Pair>
+				<zIndex>YIELD_DISCONTENT</zIndex>
+				<iValue>50</iValue>
+			</Pair>
+ -->
+			<Pair>
+				<zIndex>YIELD_TRAINING</zIndex>
+				<iValue>25</iValue>
+			</Pair>
+		</aiYieldModifier>
+	</Entry>
 	
 	<!-- Steele -->
 <!--

@@ -91,9 +91,11 @@
 - Cathedrals: no more +50% Culture, flat +8 Culture instead. 
 -- All other effects that give +X% Culture now give flat +X/5 Culture instead. (negative % effects still remain)
 - Freedom: +2 Growth (instead of +20%)
--- Growth and Happiness: All other effects that give +X% Growth/Happiness now give flat +X/10 Growth/Happiness instead. (negative % effects still remain)
+-- Growth and Happiness: All other effects that give +X% Growth/Happiness/Discontent now give flat +X/10 Growth/Happiness instead.
+    (negative % effects for Growth/Happiness still remain)
 - Religious Improvements block Improvements from other Religins again
 - Disabled chopping and Tile buying for invisible units
+- Steele bonuses for Family classes other than Champion/Traders/Clerics/Patrons are now in line with one of these 4
 
 
 
@@ -117,7 +119,7 @@ If you try any other way to contact me, my answer could take months.</descriptio
   <modplatform>Modio</modplatform>
   <modioID>2226901</modioID>
   <modioFileID>0</modioFileID>
-  <modversion>0.8.1.4</modversion>
+  <modversion>0.8.1.5</modversion>
   <modbuild>1.0.85345</modbuild>
   <homepage>https://forums.civfanatics.com/threads/mod-fims-collection-of-small-mods.678240/</homepage>
   <tags>GameInfo,Event,UI</tags>
