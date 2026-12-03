@@ -1,4 +1,5 @@
 Version history
+[0.2.4.6] Update for new game version 1.0.85750: Reverted the doubling of Science Costs for Law upkeep
 [0.2.4.5] The effect the gives +50% Discontent now gives flat +3 Discontent.
 [0.2.4.4] Converted all effects that give +X% Culture/Growth/Happiness to flat bonuses (+X/5 Culture, +X/10 Growth/Happiness), negative % effects remain,
           Steele bonuses for Family classes other than Champion/Traders/Clerics/Patrons are now in line with one of these 4.

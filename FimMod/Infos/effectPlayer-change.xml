@@ -52,6 +52,33 @@
 		</aiYieldRate>
 	</Entry>
 	<Entry>
+		<zType>EFFECTPLAYER_UPKEEP_MEDIUM_SCIENCE</zType>
+		<aiYieldUpkeep>
+			<Pair>
+				<zIndex>YIELD_SCIENCE</zIndex>
+				<iValue>-5</iValue>
+			</Pair>
+		</aiYieldUpkeep>
+	</Entry>
+	<Entry>
+		<zType>EFFECTPLAYER_UPKEEP_HIGH_SCIENCE</zType>
+		<aiYieldUpkeep>
+			<Pair>
+				<zIndex>YIELD_SCIENCE</zIndex>
+				<iValue>-10</iValue>
+			</Pair>
+		</aiYieldUpkeep>
+	</Entry>
+	<Entry>
+		<zType>EFFECTPLAYER_UPKEEP_VERY_HIGH_SCIENCE</zType>
+		<aiYieldUpkeep>
+			<Pair>
+				<zIndex>YIELD_SCIENCE</zIndex>
+				<iValue>-20</iValue>
+			</Pair>
+		</aiYieldUpkeep>
+	</Entry>
+	<Entry>
 		<zType>EFFECTPLAYER_TRAIT_BUILDER_ARCHETYPE</zType>
 		<bAddUrban>0</bAddUrban>
 	</Entry>

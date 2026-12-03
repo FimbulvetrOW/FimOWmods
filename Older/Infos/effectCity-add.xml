@@ -60,10 +60,6 @@
 		</aiYieldRateDefending>
 	</Entry>
 	<Entry>
-		<zType>EFFECTCITY_SPECIALISTCLASS_ACOLYTE</zType>
-		<Name>TEXT_SPECIALISTCLASS_ACOLYTE</Name>
-	</Entry>
-	<Entry>
 		<zType>EFFECTCITY_COMBINATION_HEDONISTIC_OPULENCE_LUXURY</zType>
 		<Name>TEXT_IMPROVEMENT_PALATIAL_ESTATES</Name>
 		<iFamilyOpinion>5</iFamilyOpinion>
