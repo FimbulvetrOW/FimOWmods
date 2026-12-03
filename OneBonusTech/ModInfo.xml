@@ -18,6 +18,7 @@ Source is on github: https://github.com/FimbulvetrOW/OneBonus
 Requires 0harmony mod for Harmony DLL
 
 Version history
+[1.0.2] Update for new game version 1.0.85750
 [1.0.1] Just a bit of code cleanup
 [1.0] Initial release</description>
   <modpicture>OneBonus.jpg</modpicture>
@@ -25,8 +26,8 @@ Version history
   <modplatform>Modio</modplatform>
   <modioID>6233280</modioID>
   <modioFileID>0</modioFileID>
-  <modversion>1.0.1</modversion>
-  <modbuild>1.0.84365</modbuild>
+  <modversion>1.0.2</modversion>
+  <modbuild>1.0.85750</modbuild>
   <homepage>https://github.com/FimbulvetrOW/OneBonus</homepage>
   <tags>GameInfo</tags>
   <singlePlayer>true</singlePlayer>
